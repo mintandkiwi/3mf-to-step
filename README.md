@@ -48,6 +48,13 @@ python -m pip install -e .
 CadQuery 会安装 OpenCascade，PyMeshLab 用于高面数模型的拓扑保持减面，因此首次
 安装下载量较大。
 
+Ubuntu/Debian 需要为 PyMeshLab 安装 OpenGL 运行库：
+
+```bash
+sudo apt-get update
+sudo apt-get install -y libgl1 libegl1 libopengl0
+```
+
 ### macOS 快速启动
 
 克隆或下载仓库后：
