@@ -1,0 +1,13 @@
+.venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+.pytest_cache/
+build/
+dist/
+*.3mf
+*.step
+*.stp
+*_parts/

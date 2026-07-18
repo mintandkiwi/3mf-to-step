@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "three-mf-to-step"
+version = "0.4.0"
+description = "Convert 3MF triangle meshes to faceted STEP shells or solids."
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = {text = "MIT"}
+authors = [{name = "Yancy Chan"}]
+keywords = ["3mf", "step", "stp", "cad", "mesh", "opencascade"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Environment :: MacOS X",
+  "Intended Audience :: Manufacturing",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics :: 3D Modeling",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "cadquery>=2.5,<3",
+  "numpy>=1.26,<3",
+  "pymeshlab>=2025.7,<2027",
+]
+
+[project.urls]
+Homepage = "https://github.com/mintandkiwi/3mf-to-step"
+Source = "https://github.com/mintandkiwi/3mf-to-step"
+Issues = "https://github.com/mintandkiwi/3mf-to-step/issues"
+
+[project.scripts]
+3mf-to-step = "three_mf_to_step.cli:main"
+3mf-to-step-gui = "three_mf_to_step.gui:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
